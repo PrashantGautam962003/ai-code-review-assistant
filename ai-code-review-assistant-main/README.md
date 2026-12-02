@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 ![AI Code Review Assistant](assets/banner.png)
 
 An AI-powered developer tool that analyzes Python code and suggests improvements related to code quality, performance, and best practices.
