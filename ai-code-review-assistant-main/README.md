@@ -141,5 +141,4 @@ Integration with GitHub pull requests
 Security vulnerability detection
 CI/CD integration for automated code reviews
 
-**License**
-MIT License
+
